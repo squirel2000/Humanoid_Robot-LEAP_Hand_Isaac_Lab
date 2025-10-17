@@ -1,3 +1,21 @@
+[project]
+name = "LEAP-Issaaclab"
+version = "0.1.0"
+description = "LEAP Hand integration for NVIDIA IsaacLab"
+authors = [
+  { name="Kenneth Shaw", email="kshaw2@andrew.cmu.edu" },
+  { name="Sri Anumakonda", email="srianumakonda@cmu.edu" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["leap","isaaclab","robotics"]
+dependencies = [
+  "numpy",
+  "torch",
+  "isaac-sim>=4.5",
+  "ios…"
+]
+
 [build-system]
 requires = ["setuptools", "toml"]
 build-backend = "setuptools.build_meta"
