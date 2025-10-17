@@ -38,7 +38,3 @@ _build
 source/LEAP_Isaaclab/LEAP_Isaaclab/tasks/leap_crawler/*
 source/LEAP_Isaaclab/LEAP_Isaaclab/deployment_scripts/leap_crawler.py
 source/LEAP_Isaaclab/LEAP_Isaaclab/tasks/leap_three_axis_reorient/*
-
-# USD files generated during runtime
-source/LEAP_Isaaclab/LEAP_Isaaclab/assets/leap_hand_v1_right/*.usd
-source/LEAP_Isaaclab/LEAP_Isaaclab/assets/leap_hand_v1_right/configuration/*.usd

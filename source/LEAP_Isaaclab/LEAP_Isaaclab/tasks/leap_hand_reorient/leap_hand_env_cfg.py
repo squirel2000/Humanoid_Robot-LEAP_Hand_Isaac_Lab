@@ -166,7 +166,7 @@ class LeapHandEnvCfg(DirectRLEnvCfg):
     )
     
     # scene
-    scene: InteractiveSceneCfg = InteractiveSceneCfg(num_envs=8192, env_spacing=0.75, replicate_physics=False)
+    scene: InteractiveSceneCfg = InteractiveSceneCfg(num_envs=2048, env_spacing=0.75, replicate_physics=False)
     # reward scales
     z_rotation_steps = 16
     dist_reward_scale = -10.0
